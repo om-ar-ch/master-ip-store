@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.tailwindcss.com 'unsafe-inline'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.stripe.com https://checkout.stripe.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://checkout.stripe.com https://www.paypal.com;" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <title>Master Ip — Wing Chun Solo Training &amp; Conditioning</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background-color: #120d0a;
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(185, 28, 28, 0.14), transparent 42%),
+        radial-gradient(circle at 85% 20%, rgba(217, 119, 6, 0.11), transparent 45%),
+        repeating-linear-gradient(90deg, rgba(255, 248, 231, 0.015) 0px, rgba(255, 248, 231, 0.015) 1px, transparent 1px, transparent 64px);
+      color: #f5efe6;
+    }
+    .font-display {
+      font-family: 'Cinzel', Georgia, serif;
+    }
+    .wood-panel {
+      background: linear-gradient(180deg, rgba(33, 22, 16, 0.94) 0%, rgba(22, 14, 10, 0.96) 100%);
+      border: 1px solid rgba(180, 120, 56, 0.28);
+      box-shadow: inset 0 1px 0 rgba(251, 191, 36, 0.08), 0 14px 30px rgba(0, 0, 0, 0.45);
+    }
+    .centerline-rule {
+      position: relative;
+    }
+    .centerline-rule::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background: linear-gradient(180deg, transparent, rgba(220, 38, 38, 0.35), rgba(245, 158, 11, 0.35), transparent);
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-600 selection:text-stone-950">
+  <!-- Top Navigation -->
+  <header class="border-b border-amber-900/40 sticky top-0 bg-[#120d0a]/95 backdrop-blur z-20">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 rounded-md border border-amber-500/50 bg-red-950/60 flex items-center justify-center font-display font-bold text-amber-300 text-sm tracking-widest group-hover:border-amber-400 transition-colors">
+          詠春
+        </span>
+        <div>
+          <span class="font-display font-bold tracking-wider uppercase text-lg text-amber-100 block leading-none">
+            Master Ip
+          </span>
+          <span class="text-[11px] tracking-widest uppercase text-amber-500/80">
+            Solo Wing Chun Hall
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm text-stone-300">
+        <a href="#course" class="hover:text-amber-300 transition-colors">Curriculum</a>
+        <a href="#gear" class="hover:text-amber-300 transition-colors">Training Gear</a>
+        <a href="#about-wing-chun" class="hover:text-amber-300 transition-colors">About Wing Chun</a>
+        <a href="#checkout" class="hover:text-amber-300 transition-colors">Checkout</a>
+        <a href="#faq" class="hover:text-amber-300 transition-colors">FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button
+          type="button"
+          id="open-cart-btn"
+          class="border border-amber-700/50 hover:border-amber-400 bg-stone-900/80 text-amber-100 font-semibold px-3.5 py-2 rounded-md text-sm transition-colors"
+          aria-label="Open gear bag"
+        >
+          Gear Bag (<span id="cart-count">0</span>)
+        </button>
+        <button
+          type="button"
+          data-add-course="true"
+          class="bg-red-700 hover:bg-red-600 border border-amber-500/40 text-amber-50 font-semibold px-4 py-2 rounded-md text-sm transition-colors"
+        >
+          Enroll — $49
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-14 space-y-24 centerline-rule">
+    <!-- Hero Section -->
+    <section class="grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 text-amber-400 text-xs font-semibold uppercase tracking-[0.2em] border-b border-amber-500/30 pb-1.5">
+          <span>Direct Line • Economy of Motion • Solo Practice</span>
+        </div>
+        <h1 class="font-display text-4xl sm:text-5xl font-bold leading-tight tracking-wide text-amber-50">
+          Sharpen Your Centerline &amp; Solo Strikes at Home.
+        </h1>
+        <p class="text-stone-300/90 text-base sm:text-lg leading-relaxed max-w-2xl">
+          Grounded Wing Chun fundamentals—stance alignment, elbow-in guard structure, straight-line punches, and repeatable solo conditioning—built for training in a quiet room without waiting on a partner.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <button
+            type="button"
+            data-add-course="true"
+            class="bg-red-700 hover:bg-red-600 border border-amber-400/40 text-amber-50 font-semibold px-6 py-3.5 rounded-md transition-colors"
+          >
+            Begin Solo Course — $49
+          </button>
+          <a href="#gear" class="border border-amber-700/50 hover:border-amber-400 bg-stone-900/70 text-amber-200 font-semibold px-6 py-3.5 rounded-md transition-colors">
+            Explore Solo Gear
+          </a>
+        </div>
+
+        <div id="funnel" class="wood-panel rounded-lg p-4 max-w-xl mt-4">
+          <p class="text-xs text-stone-300">
+            From Instagram? Comment <span class="text-amber-300 font-bold tracking-wider">"WINGCHUN"</span> on our Reel—or grab the solo stance &amp; guard checklist:
+          </p>
+          <form id="lead-form" class="mt-3 flex flex-col sm:flex-row gap-2.5" novalidate>
+            <!-- Honeypot field against spam bots -->
+            <input type="text" name="website_url" id="lead-hp" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+            <input
+              type="email"
+              id="lead-email"
+              required
+              maxlength="120"
+              placeholder="Enter email for the solo drill checklist"
+              class="flex-1 bg-[#120d0a] border border-amber-800/60 focus:border-amber-400 focus:outline-none rounded-md px-3.5 py-2 text-sm text-amber-50 placeholder:text-stone-500"
+            />
+            <button
+              type="submit"
+              class="bg-amber-600 hover:bg-amber-500 text-stone-950 font-bold px-4 py-2 rounded-md text-sm transition-colors"
+            >
+              Send Checklist
+            </button>
+          </form>
+          <p id="lead-status" class="text-xs text-emerald-400 mt-2 hidden" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 wood-panel rounded-xl p-6 space-y-5">
+        <div class="aspect-video rounded-lg border border-amber-700/40 bg-gradient-to-br from-[#2b1512] via-[#1c120d] to-[#120c09] p-5 flex flex-col justify-between">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-bold uppercase tracking-widest bg-red-900/70 text-amber-300 border border-amber-500/30 px-2.5 py-1 rounded">
+              Foundational Drill
+            </span>
+            <span class="font-display text-amber-400/75 text-sm tracking-widest">中線</span>
+          </div>
+          <div>
+            <p class="font-display text-xl font-bold text-amber-50">Centerline, Root &amp; Guard Reset</p>
+            <p class="text-xs text-stone-300/80 mt-1">Short solo rounds focused on posture, elbow protection, and clean hand returns.</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-3 text-center">
+          <div class="bg-[#120d0a]/90 border border-amber-900/50 rounded-lg p-3">
+            <p class="font-display font-bold text-amber-200 text-lg">4</p>
+            <p class="text-xs text-stone-400">Training Stages</p>
+          </div>
+          <div class="bg-[#120d0a]/90 border border-amber-900/50 rounded-lg p-3">
+            <p class="font-display font-bold text-amber-200 text-lg">12</p>
+            <p class="text-xs text-stone-400">Solo Lessons</p>
+          </div>
+          <div class="bg-[#120d0a]/90 border border-amber-900/50 rounded-lg p-3">
+            <p class="font-display font-bold text-amber-200 text-lg">Solo</p>
+            <p class="text-xs text-stone-400">Small-Space Ready</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Wing Chun Section -->
+    <section id="about-wing-chun" class="space-y-8">
+      <div class="max-w-3xl space-y-3">
+        <p class="text-amber-400 text-xs font-bold uppercase tracking-[0.2em]">Principles &amp; Lineage Context</p>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-amber-50">About Wing Chun</h2>
+        <p class="text-stone-300/90 text-sm sm:text-base leading-relaxed">
+          Wing Chun is a Southern Chinese martial art known for directness, compact posture, simultaneous defense and offense concepts, and practical structure rather than big, sweeping acrobatics.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="wood-panel rounded-xl p-6 space-y-2">
+          <h3 class="font-display text-xl font-bold text-amber-100">The Centerline</h3>
+          <p class="text-sm text-stone-300/80 leading-relaxed">
+            Training centers around protecting your own front axis while directing strikes down the most direct path to an opponent's center.
+          </p>
+        </div>
+
+        <div class="wood-panel rounded-xl p-6 space-y-2">
+          <h3 class="font-display text-xl font-bold text-amber-100">Elbow-In Structure</h3>
+          <p class="text-sm text-stone-300/80 leading-relaxed">
+            Keeping elbows close to the body helps shield the ribs and torso while supporting straight hand mechanics and clean deflection angles.
+          </p>
+        </div>
+
+        <div class="wood-panel rounded-xl p-6 space-y-2">
+          <h3 class="font-display text-xl font-bold text-amber-100">Economy of Motion</h3>
+          <p class="text-sm text-stone-300/80 leading-relaxed">
+            Rather than relying on wide telegraphed wind-ups, practice emphasizes clean alignment, smooth transitions, and returning to guard quickly.
+          </p>
+        </div>
+      </div>
+
+      <div class="wood-panel rounded-xl p-7 space-y-3">
+        <h3 class="font-display text-2xl font-bold text-amber-50">Ip Man, Bruce Lee &amp; Solo Practice</h3>
+        <p class="text-sm sm:text-base text-stone-300/85 leading-relaxed">
+          Wing Chun gained wide international recognition through teachers like Ip Man in Hong Kong and students such as Bruce Lee, who studied Wing Chun before developing Jeet Kune Do. While partner work and live instruction are valuable over time, beginners can still build real familiarity at home with stance, guard placement, straight-line shadow drills, and basic conditioning.
+        </p>
+        <p class="text-xs text-stone-400">
+          Note: This page is an independent solo training platform and is not officially affiliated with the Ip family estate, film productions, or trademarked franchises.
+        </p>
+      </div>
+    </section>
+
+    <!-- Course Curriculum Section -->
+    <section id="course" class="space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div class="max-w-2xl space-y-2">
+          <p class="text-amber-400 text-xs font-bold uppercase tracking-[0.2em]">Solo Curriculum</p>
+          <h2 class="font-display text-3xl font-bold text-amber-50">Four Stages of Practice</h2>
+          <p class="text-stone-300/85 text-sm sm:text-base">
+            Structured progression from stance and elbow alignment to straight strikes, parries, and timed solo rounds.
+          </p>
+        </div>
+        <button
+          type="button"
+          data-add-course="true"
+          class="bg-red-700 hover:bg-red-600 border border-amber-400/40 text-amber-50 font-semibold px-5 py-2.5 rounded-md text-sm transition-colors self-start sm:self-auto"
+        >
+          Add Full Course ($49.00)
+        </button>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <article class="wood-panel rounded-xl p-6 space-y-3">
+          <span class="text-amber-400 text-xs font-bold tracking-widest">STAGE I</span>
+          <h3 class="font-display text-xl font-bold text-amber-50">Centerline &amp; Stance</h3>
+          <p class="text-sm text-stone-300/80">
+            Align your base, protect the center, and keep elbows tucked without stiff shoulders.
+          </p>
+          <ul class="text-xs text-stone-300 space-y-1.5 pt-2 border-t border-amber-900/40">
+            <li>• Centerline awareness &amp; base</li>
+            <li>• Guard placement &amp; elbows in</li>
+            <li>• Stance &amp; tension corrections</li>
+          </ul>
+        </article>
+
+        <article class="wood-panel rounded-xl p-6 space-y-3">
+          <span class="text-amber-400 text-xs font-bold tracking-widest">STAGE II</span>
+          <h3 class="font-display text-xl font-bold text-amber-50">Direct Strikes &amp; Flow</h3>
+          <p class="text-sm text-stone-300/80">
+            Drill straight-line punches, smooth alternating hand speed, and immediate guard recovery.
+          </p>
+          <ul class="text-xs text-stone-300 space-y-1.5 pt-2 border-t border-amber-900/40">
+            <li>• Vertical fist &amp; direct line</li>
+            <li>• Alternating rhythm &amp; flow</li>
+            <li>• Resetting to guard cleanly</li>
+          </ul>
+        </article>
+
+        <article class="wood-panel rounded-xl p-6 space-y-3">
+          <span class="text-amber-400 text-xs font-bold tracking-widest">STAGE III</span>
+          <h3 class="font-display text-xl font-bold text-amber-50">Parries &amp; Footwork</h3>
+          <p class="text-sm text-stone-300/80">
+            Practice basic hand deflections, step-and-pivot movement, and solo shadow sequences.
+          </p>
+          <ul class="text-xs text-stone-300 space-y-1.5 pt-2 border-t border-amber-900/40">
+            <li>• Basic parries &amp; redirects</li>
+            <li>• Stepping &amp; pivoting on line</li>
+            <li>• Footwork + hand shadow drills</li>
+          </ul>
+        </article>
+
+        <article class="wood-panel rounded-xl p-6 space-y-3">
+          <span class="text-amber-400 text-xs font-bold tracking-widest">STAGE IV</span>
+          <h3 class="font-display text-xl font-bold text-amber-50">Solo Rounds &amp; Routine</h3>
+          <p class="text-sm text-stone-300/80">
+            Build timed solo rounds, forearm and shoulder endurance, and a weekly home schedule.
+          </p>
+          <ul class="text-xs text-stone-300 space-y-1.5 pt-2 border-t border-amber-900/40">
+            <li>• Timed solo training rounds</li>
+            <li>• Forearm &amp; wrist endurance</li>
+            <li>• Weekly home training plan</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Dropshipping Gear Section -->
+    <section id="gear" class="space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div class="max-w-2xl space-y-2">
+          <p class="text-amber-400 text-xs font-bold uppercase tracking-[0.2em]">Solo Training Gear</p>
+          <h2 class="font-display text-3xl font-bold text-amber-50">Compact Home Equipment</h2>
+          <p class="text-stone-300/85 text-sm sm:text-base">
+            Lightweight, low-return-rate tools built specifically for Wing Chun centerline drills, wrist conditioning, and apartment training.
+          </p>
+        </div>
+        <span class="text-xs text-amber-200/80 bg-stone-900/90 border border-amber-800/50 px-3 py-1.5 rounded-md">
+          Tracked Shipping • 6–11 Business Days
+        </span>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="product-grid">
+        <!-- Product 1: 40x40cm Cotton Canvas Wall Bag (Supplier Ref: aliexpress.com/item/1000001562613.html) -->
+        <div class="wood-panel rounded-xl p-5 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="aspect-[4/3] bg-gradient-to-br from-[#23140e] to-[#120c09] border border-amber-900/40 rounded-lg flex flex-col items-center justify-center text-center p-4 relative overflow-hidden">
+              <span class="absolute top-2.5 left-2.5 text-[10px] uppercase tracking-wider bg-red-900/80 text-amber-200 px-2 py-0.5 rounded border border-amber-500/30">Best Seller</span>
+              <svg class="w-12 h-12 text-amber-500/70 mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="6.5" cy="6.5" r="0.8" fill="currentColor" />
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" />
+                <circle cx="6.5" cy="17.5" r="0.8" fill="currentColor" />
+                <circle cx="17.5" cy="17.5" r="0.8" fill="currentColor" />
+              </svg>
+              <span class="text-xs font-semibold text-amber-200/90">40 × 40 cm Heavy Cotton Canvas</span>
+              <span class="text-[11px] text-stone-400 mt-0.5">Ships Unfilled (~160 g) • Reinforced Grommets</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-amber-50">40×40 cm Cotton Canvas Wall Bag</h3>
+            <p class="text-sm text-stone-300/80">
+              Compact square wall-mounted strike pad with corner grommets for vertical chain punches and palm strikes. Ships unfilled—fill at home with rice, dried beans, or sand.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-amber-900/40">
+            <div>
+              <span class="font-bold text-lg text-amber-200">$29.00</span>
+              <span class="text-xs text-stone-500 line-through ml-1.5">$42.00</span>
+            </div>
+            <button
+              type="button"
+              data-sku="WC-WALLPAD-01"
+              class="add-to-bag-btn bg-amber-600 hover:bg-amber-500 text-stone-950 font-bold text-sm px-4 py-2 rounded-md transition-colors"
+            >
+              Add to Bag
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 2: Rattan Training Ring (Supplier Ref: aliexpress.com/item/1005004477787160.html) -->
+        <div class="wood-panel rounded-xl p-5 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="aspect-[4/3] bg-gradient-to-br from-[#23140e] to-[#120c09] border border-amber-900/40 rounded-lg flex flex-col items-center justify-center text-center p-4 relative overflow-hidden">
+              <span class="absolute top-2.5 left-2.5 text-[10px] uppercase tracking-wider bg-amber-900/80 text-amber-200 px-2 py-0.5 rounded border border-amber-500/30">Essential Tool</span>
+              <svg class="w-12 h-12 text-amber-500/70 mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="7.5" />
+                <circle cx="12" cy="12" r="5" />
+              </svg>
+              <span class="text-xs font-semibold text-amber-200/90">Natural Smooth Rattan (22 cm)</span>
+              <span class="text-[11px] text-stone-400 mt-0.5">Sanded &amp; Sealed Joint • Elbow-In Alignment</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-amber-50">Traditional Wing Chun Rattan Ring</h3>
+            <p class="text-sm text-stone-300/80">
+              22 cm natural rattan Chi Sao &amp; centerline ring. Trains both hands to maintain forward pressure, proper elbow-in structure, and connected transitions.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-amber-900/40">
+            <div>
+              <span class="font-bold text-lg text-amber-200">$24.00</span>
+              <span class="text-xs text-stone-500 line-through ml-1.5">$34.00</span>
+            </div>
+            <button
+              type="button"
+              data-sku="WC-RATTAN-03"
+              class="add-to-bag-btn bg-amber-600 hover:bg-amber-500 text-stone-950 font-bold text-sm px-4 py-2 rounded-md transition-colors"
+            >
+              Add to Bag
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="wood-panel rounded-xl p-5 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="aspect-[4/3] bg-gradient-to-br from-[#23140e] to-[#120c09] border border-amber-900/40 rounded-lg flex flex-col items-center justify-center text-center p-4">
+              <svg class="w-12 h-12 text-amber-500/70 mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <circle cx="12" cy="5" r="2" />
+                <circle cx="12" cy="18" r="3" />
+                <path d="M12 7v8" stroke-dasharray="2 2" />
+              </svg>
+              <span class="text-xs font-semibold text-amber-200/90">Headband + 2 Soft PU Foam Balls</span>
+              <span class="text-[11px] text-stone-400 mt-0.5">Adjustable Nylon • Dual Speed Levels</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-amber-50">Centerline Reflex Ball Kit</h3>
+            <p class="text-sm text-stone-300/80">
+              Sharpens eye-hand timing, guard recovery, and straight-line punch accuracy in 10-minute solo rounds anywhere.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-amber-900/40">
+            <div>
+              <span class="font-bold text-lg text-amber-200">$18.00</span>
+            </div>
+            <button
+              type="button"
+              data-sku="WC-REFLEX-04"
+              class="add-to-bag-btn bg-amber-600 hover:bg-amber-500 text-stone-950 font-bold text-sm px-4 py-2 rounded-md transition-colors"
+            >
+              Add to Bag
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="wood-panel rounded-xl p-5 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="aspect-[4/3] bg-gradient-to-br from-[#23140e] to-[#120c09] border border-amber-900/40 rounded-lg flex flex-col items-center justify-center text-center p-4">
+              <svg class="w-12 h-12 text-amber-500/70 mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path d="M4 12h16M7 8v8M17 8v8" stroke-linecap="round" />
+              </svg>
+              <span class="text-xs font-semibold text-amber-200/90">180" Cotton-Spandex Blend (Pair)</span>
+              <span class="text-[11px] text-stone-400 mt-0.5">Thumb Loop + Wide Hook-and-Loop</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-amber-50">Elastic Wrist &amp; Hand Wraps</h3>
+            <p class="text-sm text-stone-300/80">
+              Locks wrist alignment for vertical-fist impact on canvas wall bags and protects knuckles during high-rep conditioning.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-amber-900/40">
+            <div>
+              <span class="font-bold text-lg text-amber-200">$14.00</span>
+            </div>
+            <button
+              type="button"
+              data-sku="WC-WRAPS-05"
+              class="add-to-bag-btn bg-amber-600 hover:bg-amber-500 text-stone-950 font-bold text-sm px-4 py-2 rounded-md transition-colors"
+            >
+              Add to Bag
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 6: Bundle -->
+        <div class="wood-panel rounded-xl p-5 flex flex-col justify-between space-y-5 border-amber-500/50">
+          <div class="space-y-3">
+            <div class="aspect-[4/3] bg-gradient-to-br from-[#351712] to-[#120c09] border border-amber-500/40 rounded-lg flex flex-col items-center justify-center text-center p-4 relative overflow-hidden">
+              <span class="absolute top-2.5 left-2.5 text-[10px] uppercase tracking-wider bg-amber-500 text-stone-950 font-bold px-2 py-0.5 rounded">Save $18</span>
+              <svg class="w-12 h-12 text-amber-300 mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" stroke-linejoin="round" />
+              </svg>
+              <span class="text-xs font-semibold text-amber-200">Complete Home Hall Starter Kit</span>
+              <span class="text-[11px] text-stone-300 mt-0.5">40×40 Wall Bag + 22 cm Rattan Ring + Wraps</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-amber-50">Solo Practitioner Gear Bundle</h3>
+            <p class="text-sm text-stone-300/80">
+              Everything needed for Stages I–IV: 40×40 cm canvas wall bag (unfilled), 22 cm rattan elbow ring, and a pair of 180" wrist wraps.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-amber-900/40">
+            <div>
+              <span class="font-bold text-lg text-amber-200">$49.00</span>
+              <span class="text-xs text-stone-500 line-through ml-1.5">$67.00</span>
+            </div>
+            <button
+              type="button"
+              data-sku="WC-BUNDLE-06"
+              class="add-to-bag-btn bg-red-700 hover:bg-red-600 border border-amber-400/40 text-amber-50 font-bold text-sm px-4 py-2 rounded-md transition-colors"
+            >
+              Add Bundle
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Interactive Checkout Section -->
+    <section id="checkout" class="space-y-8">
+      <div class="max-w-2xl space-y-2">
+        <p class="text-amber-400 text-xs font-bold uppercase tracking-[0.2em]">Secure Order &amp; Enrollment</p>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-amber-50">Checkout</h2>
+        <p class="text-stone-300/85 text-sm sm:text-base">
+          Review your digital course access and solo training gear below. Payments are processed via encrypted hosted checkout (PCI-DSS Level 1).
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Customer & Shipping Form -->
+        <form id="checkout-form" class="lg:col-span-7 wood-panel rounded-xl p-6 sm:p-8 space-y-6" novalidate>
+          <!-- Honeypot -->
+          <input type="text" name="company_fax" id="checkout-hp" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+
+          <div class="space-y-4">
+            <h3 class="font-display text-lg font-bold text-amber-100 border-b border-amber-900/40 pb-2">
+              1. Contact &amp; Course Delivery
+            </h3>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="cust-name" class="block text-xs font-semibold text-stone-300 mb-1.5">Full Name *</label>
+                <input
+                  type="text"
+                  id="cust-name"
+                  required
+                  maxlength="80"
+                  autocomplete="name"
+                  placeholder="Alex Chen"
+                  class="w-full bg-[#120d0a] border border-amber-800/60 focus:border-amber-400 focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-amber-50"
+                />
+              </div>
+              <div>
+                <label for="cust-email" class="block text-xs font-semibold text-stone-300 mb-1.5">Email Address *</label>
+                <input
+                  type="email"
+                  id="cust-email"
+                  required
+                  maxlength="120"
+                  autocomplete="email"
+                  placeholder="alex@example.com"
+                  class="w-full bg-[#120d0a] border border-amber-800/60 focus:border-amber-400 focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-amber-50"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Shipping Fields (Shown when physical gear is in cart) -->
+          <div id="shipping-fields" class="space-y-4">
+            <div class="flex items-center justify-between border-b border-amber-900/40 pb-2">
+              <h3 class="font-display text-lg font-bold text-amber-100">2. Shipping Address (Training Gear)</h3>
+              <span class="text-[11px] text-amber-400">Tracked Parcel</span>
+            </div>
+            <div>
+              <label for="ship-address" class="block text-xs font-semibold text-stone-300 mb-1.5">Street Address *</label>
+              <input
+                type="text"
+                id="ship-address"
+                maxlength="140"
+                autocomplete="street-address"
+                placeholder="123 Wing Chun Way, Apt 4B"
+                class="w-full bg-[#120d0a] border border-amber-800/60 focus:border-amber-400 focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-amber-50"
+              />
+            </div>
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div>
+                <label for="ship-city" class="block text-xs font-semibold text-stone-300 mb-1.5">City *</label>
+                <input
+                  type="text"
+                  id="ship-city"
+                  maxlength="80"
+                  autocomplete="address-level2"
+                  placeholder="Calgary"
+                  class="w-full bg-[#120d0a] border border-amber-800/60 focus:border-amber-400 focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-amber-50"
+                />
+              </div>
+              <div>
+                <label for="ship-region" class="block text-xs font-semibold text-stone-300 mb-1.5">State / Province *</label>
+                <input
+                  type="text"
+                  id="ship-region"
+                  maxlength="60"
+                  autocomplete="address-level1"
+                  placeholder="AB"
+                  class="w-full bg-[#120d0a] border border-amber-800/60 focus:border-amber-400 focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-amber-50"
+                />
+              </div>
+              <div>
+                <label for="ship-postal" class="block text-xs font-semibold text-stone-300 mb-1.5">Postal / ZIP *</label>
+                <input
+                  type="text"
+                  id="ship-postal"
+                  maxlength="20"
+                  autocomplete="postal-code"
+                  placeholder="T2P 1J9"
+                  class="w-full bg-[#120d0a] border border-amber-800/60 focus:border-amber-400 focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-amber-50"
+                />
+              </div>
+            </div>
+            <div>
+              <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="ship-method" class="block text-xs font-semibold text-stone-300 mb-1.5">Shipping Speed *</label>
+                <select
+                  id="ship-method"
+                  class="w-full bg-[#120d0a] border border-amber-800/60 focus:border-amber-400 focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-amber-50"
+                >
+                  <option value="standard">Tracked Standard (6–11 bus. days)</option>
+                  <option value="express">Priority Air Tracked (3–6 bus. days)</option>
+                </select>
+              </div>
+              <div>
+                <label for="ship-country" class="block text-xs font-semibold text-stone-300 mb-1.5">Country *</label>
+              <select
+                id="ship-country"
+                autocomplete="country"
+                class="w-full bg-[#120d0a] border border-amber-800/60 focus:border-amber-400 focus:outline-none rounded-md px-3.5 py-2.5 text-sm text-amber-50"
+              >
+                <option value="CA">Canada</option>
+                <option value="US">United States</option>
+                <option value="GB">United Kingdom</option>
+                <option value="AU">Australia</option>
+                <option value="OTHER">Other International</option>
+              </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-3 pt-2">
+            <label class="flex items-start gap-2.5 text-xs text-stone-300 cursor-pointer">
+              <input type="checkbox" id="terms-agree" required class="mt-0.5 accent-amber-500" />
+              <span>
+                I agree to the <a href="#faq" class="underline text-amber-300">Terms of Service &amp; Refund Policy</a> and understand physical gear ships within 6–11 business days.
+              </span>
+            </label>
+          </div>
+
+          <div id="checkout-error" class="hidden text-xs text-red-300 bg-red-950/60 border border-red-700/60 rounded-md p-3" role="alert"></div>
+          <div id="checkout-success" class="hidden text-xs text-emerald-200 bg-emerald-950/60 border border-emerald-700/60 rounded-md p-4 space-y-1.5" role="status"></div>
+
+          <button
+            type="submit"
+            id="submit-checkout-btn"
+            class="w-full bg-red-700 hover:bg-red-600 border border-amber-400/50 text-amber-50 font-bold py-3.5 px-6 rounded-md transition-colors text-base"
+          >
+            Continue to Encrypted Payment (<span id="checkout-btn-total">$49.00</span>)
+          </button>
+
+          <p class="text-[11px] text-center text-stone-400">
+            🔒 Card details are never entered or stored on this page. You will be redirected to Stripe / PayPal hosted checkout.
+          </p>
+        </form>
+
+        <!-- Order Summary Sidebar -->
+        <aside class="lg:col-span-5 wood-panel rounded-xl p-6 space-y-5 sticky top-24">
+          <div class="flex items-center justify-between border-b border-amber-900/40 pb-3">
+            <h3 class="font-display text-lg font-bold text-amber-50">Order Summary</h3>
+            <button type="button" id="reset-default-order-btn" class="text-xs text-amber-400 hover:text-amber-300 underline">
+              Reset
+            </button>
+          </div>
+
+          <div id="checkout-summary-items" class="space-y-3 text-sm"></div>
+          <div id="shipping-quote-note" class="text-[11px] text-amber-200/85 bg-[#120d0a] border border-amber-900/50 rounded-md px-3 py-2">
+            Select your destination country and shipping speed to calculate live shipping.
+          </div>
+
+          <!-- Quick Upsell Toggle inside Checkout -->
+          <div id="checkout-upsell-box" class="bg-[#120d0a] border border-amber-700/40 rounded-lg p-3.5 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-amber-300 uppercase tracking-wider">Recommended Add-On</span>
+              <span class="text-xs font-bold text-amber-200">+$24.00</span>
+            </div>
+            <p class="text-xs text-stone-300">
+              Add the <strong>Traditional Rattan Training Ring</strong> to lock in elbow-in posture during Stage I &amp; II drills.
+            </p>
+            <button
+              type="button"
+              data-sku="WC-RATTAN-03"
+              class="add-to-bag-btn text-xs bg-amber-600 hover:bg-amber-500 text-stone-950 font-bold px-3 py-1.5 rounded transition-colors"
+            >
+              + Add Rattan Ring
+            </button>
+          </div>
+
+          <div class="border-t border-amber-900/40 pt-4 space-y-2 text-sm">
+            <div class="flex justify-between text-stone-300">
+              <span>Subtotal</span>
+              <span id="summary-subtotal">$49.00</span>
+            </div>
+            <div class="flex justify-between text-stone-300">
+              <span>Shipping</span>
+              <span id="summary-shipping">Free (Digital)</span>
+            </div>
+            <div class="flex justify-between font-bold text-lg text-amber-100 pt-2 border-t border-amber-900/40">
+              <span>Total (USD)</span>
+              <span id="summary-total">$49.00</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="space-y-5 max-w-3xl">
+      <h2 class="font-display text-2xl font-bold text-amber-50">Common Questions</h2>
+      <div class="space-y-3">
+        <details class="wood-panel rounded-xl p-5" open>
+          <summary class="font-semibold text-amber-100 cursor-pointer list-none flex items-center justify-between">
+            <span>Do I need a partner or wide-open gym space?</span>
+            <span class="text-amber-400 text-sm">+</span>
+          </summary>
+          <p class="text-sm text-stone-300/80 mt-3">
+            No. Every lesson is designed around solo stance, guard structure, footwork, and conditioning drills you can run in a small room.
+          </p>
+        </details>
+
+        <details class="wood-panel rounded-xl p-5">
+          <summary class="font-semibold text-amber-100 cursor-pointer list-none flex items-center justify-between">
+            <span>How quickly do digital lessons and physical gear arrive?</span>
+            <span class="text-amber-400 text-sm">+</span>
+          </summary>
+          <p class="text-sm text-stone-300/80 mt-3">
+            Digital course access is unlocked immediately by email upon payment confirmation. Physical training gear ships with tracking in 6–11 business days.
+          </p>
+        </details>
+
+        <details class="wood-panel rounded-xl p-5">
+          <summary class="font-semibold text-amber-100 cursor-pointer list-none flex items-center justify-between">
+            <span>What is your refund and return policy?</span>
+            <span class="text-amber-400 text-sm">+</span>
+          </summary>
+          <p class="text-sm text-stone-300/80 mt-3">
+            The Solo Wing Chun Course includes a 14-day satisfaction guarantee. Unused training gear in original packaging can be returned within 30 days of delivery.
+          </p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- Gear Bag Drawer/Modal -->
+  <div id="cart-modal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-30" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+    <div class="wood-panel rounded-xl max-w-md w-full p-6 space-y-5">
+      <div class="flex items-center justify-between border-b border-amber-900/50 pb-3">
+        <h3 id="cart-title" class="font-display font-bold text-lg text-amber-50">Your Gear Bag</h3>
+        <button type="button" id="close-cart-btn" class="text-stone-400 hover:text-amber-200 text-sm font-semibold">Close</button>
+      </div>
+      <div id="cart-items" class="space-y-2.5 max-h-60 overflow-y-auto text-sm"></div>
+      <div class="border-t border-amber-900/50 pt-4 flex items-center justify-between">
+        <span class="text-sm text-stone-300">Subtotal</span>
+        <span id="cart-total" class="font-bold text-lg text-amber-200">$0.00</span>
+      </div>
+      <div class="flex gap-3">
+        <button type="button" id="clear-cart-btn" class="border border-amber-800/60 hover:border-amber-500 text-stone-300 text-sm font-semibold px-4 py-2.5 rounded-md">
+          Clear
+        </button>
+        <a href="#checkout" id="modal-checkout-link" class="flex-1 text-center bg-amber-600 hover:bg-amber-500 text-stone-950 font-bold text-sm px-4 py-2.5 rounded-md">
+          Go to Checkout
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-amber-900/40 py-10 px-6 text-center text-xs text-stone-400 space-y-2">
+    <p class="font-display text-amber-200/90 tracking-wider">Master Ip — Solo Wing Chun Training</p>
+    <p>
+      <a href="#about-wing-chun" class="underline hover:text-amber-300">About Wing Chun</a> •
+      Support: <span class="text-stone-300">support@masteriptraining.com</span> •
+      <a href="#faq" class="underline hover:text-amber-300">Shipping &amp; Returns</a> •
+      <a href="#checkout" class="underline hover:text-amber-300">Checkout</a>
+    </p>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      // Trusted server-side style catalog (prevents DOM price tampering)
+      const CATALOG = Object.freeze({
+        "WC-COURSE-00": {
+          sku: "WC-COURSE-00",
+          name: "Master Ip Solo Wing Chun Course (Full Access)",
+          price: 49.00,
+          type: "digital",
+          stripePaymentLink: "https://buy.stripe.com/3cIeV72bB1TSd6C8DP7Vm02"
+        },
+        "WC-WALLPAD-01": {
+          sku: "WC-WALLPAD-01",
+          name: "40×40 cm Cotton Canvas Wall Bag (Unfilled)",
+          price: 29.00,
+          type: "physical",
+          supplierRef: "https://www.aliexpress.com/item/1000001562613.html"
+        },
+        "WC-RATTAN-03": {
+          sku: "WC-RATTAN-03",
+          name: "Traditional Wing Chun Rattan Ring (22 cm)",
+          price: 24.00,
+          type: "physical",
+          supplierRef: "https://www.aliexpress.com/item/1005004477787160.html"
+        },
+        "WC-REFLEX-04": {
+          sku: "WC-REFLEX-04",
+          name: "Centerline Reflex Ball Kit",
+          price: 18.00,
+          type: "physical"
+        },
+        "WC-WRAPS-05": {
+          sku: "WC-WRAPS-05",
+          name: "Elastic Wrist & Hand Wraps (180\")",
+          price: 14.00,
+          type: "physical"
+        },
+        "WC-BUNDLE-06": {
+          sku: "WC-BUNDLE-06",
+          name: "Solo Practitioner Gear Bundle",
+          price: 49.00,
+          type: "physical"
+        }
+      });
+
+      // Configure your backend endpoints for live shipping rates & Stripe Checkout
+      const SHIPPING_RATES_API_ENDPOINT = "/api/shipping-rates";
+      const CHECKOUT_API_ENDPOINT = "/api/create-checkout-session";
+
+      const SKU_LOGISTICS = Object.freeze({
+        "WC-COURSE-00": { weightGrams: 0, baseRateByRegion: { CA: 0, US: 0, GB: 0, AU: 0, OTHER: 0 }, expressSurcharge: 0, freeThreshold: null },
+        "WC-WALLPAD-01": { weightGrams: 180, baseRateByRegion: { CA: 7.95, US: 8.95, GB: 11.95, AU: 12.95, OTHER: 13.95 }, expressSurcharge: 8.00, freeThreshold: 65 },
+        "WC-RATTAN-03": { weightGrams: 240, baseRateByRegion: { CA: 8.50, US: 9.50, GB: 12.50, AU: 13.50, OTHER: 14.50 }, expressSurcharge: 9.00, freeThreshold: 65 },
+        "WC-REFLEX-04": { weightGrams: 140, baseRateByRegion: { CA: 5.95, US: 6.95, GB: 9.95, AU: 10.95, OTHER: 10.95 }, expressSurcharge: 6.50, freeThreshold: 65 },
+        "WC-WRAPS-05": { weightGrams: 160, baseRateByRegion: { CA: 5.95, US: 6.95, GB: 9.95, AU: 10.95, OTHER: 10.95 }, expressSurcharge: 6.50, freeThreshold: 65 },
+        "WC-BUNDLE-06": { weightGrams: 580, baseRateByRegion: { CA: 9.95, US: 10.95, GB: 14.95, AU: 15.95, OTHER: 16.95 }, expressSurcharge: 11.00, freeThreshold: 75 }
+      });
+
+      const STORAGE_KEY = "master_ip_cart_v1";
+      let cart = loadCart();
+      let liveRateOverride = null;
+      let shippingFetchTimer = null;
+
+      function getSelectedCountry() {
+        const el = document.getElementById("ship-country");
+        return el ? el.value : "CA";
+      }
+
+      function getSelectedShipMethod() {
+        const el = document.getElementById("ship-method");
+        return el ? el.value : "standard";
+      }
+
+      function loadCart() {
+        try {
+          const raw = sessionStorage.getItem(STORAGE_KEY);
+          if (!raw) return [{ sku: "WC-COURSE-00", qty: 1 }];
+          const parsed = JSON.parse(raw);
+          if (!Array.isArray(parsed)) return [{ sku: "WC-COURSE-00", qty: 1 }];
+          const valid = parsed.filter(
+            (item) => item && typeof item.sku === "string" && Object.prototype.hasOwnProperty.call(CATALOG, item.sku) && Number.isInteger(item.qty) && item.qty > 0 && item.qty <= 20
+          );
+          return valid.length > 0 ? valid : [{ sku: "WC-COURSE-00", qty: 1 }];
+        } catch (_) {
+          return [{ sku: "WC-COURSE-00", qty: 1 }];
+        }
+      }
+
+      function saveCart() {
+        try {
+          sessionStorage.setItem(STORAGE_KEY, JSON.stringify(cart));
+        } catch (_) {
+          // Ignore storage quota errors
+        }
+      }
+
+      function addToCart(sku) {
+        if (!Object.prototype.hasOwnProperty.call(CATALOG, sku)) return;
+        const product = CATALOG[sku];
+        const existing = cart.find((item) => item.sku === sku);
+        if (existing) {
+          if (product.type === "digital") return;
+          existing.qty = Math.min(20, existing.qty + 1);
+        } else {
+          cart.push({ sku, qty: 1 });
+        }
+        liveRateOverride = null;
+        saveCart();
+        renderAll();
+        scheduleLiveShippingQuote();
+      }
+
+      function updateQty(sku, delta) {
+        const idx = cart.findIndex((item) => item.sku === sku);
+        if (idx === -1) return;
+        const nextQty = cart[idx].qty + delta;
+        if (nextQty <= 0) {
+          cart.splice(idx, 1);
+        } else {
+          cart[idx].qty = Math.min(20, nextQty);
+        }
+        liveRateOverride = null;
+        saveCart();
+        renderAll();
+        scheduleLiveShippingQuote();
+      }
+
+      function computeLocalShippingQuote(country, method, physicalSubtotal, physicalItems) {
+        if (physicalItems.length === 0) {
+          return {
+            amount: 0,
+            label: "Free (Digital)",
+            eta: "Instant email access",
+            isFree: true,
+            source: "digital"
+          };
+        }
+
+        let highestBase = 0;
+        let additionalQty = 0;
+        let maxFreeThreshold = 65;
+        let expressAdd = 8.00;
+        let totalGrams = 0;
+
+        for (const entry of physicalItems) {
+          const log = SKU_LOGISTICS[entry.sku] || SKU_LOGISTICS["WC-WALLPAD-01"];
+          const regBase = Object.prototype.hasOwnProperty.call(log.baseRateByRegion, country)
+            ? log.baseRateByRegion[country]
+            : log.baseRateByRegion.OTHER;
+
+          if (regBase > highestBase) {
+            highestBase = regBase;
+            expressAdd = log.expressSurcharge;
+          }
+          if (typeof log.freeThreshold === "number" && log.freeThreshold > maxFreeThreshold) {
+            maxFreeThreshold = log.freeThreshold;
+          }
+          additionalQty += Math.max(0, entry.qty - 1);
+          totalGrams += log.weightGrams * entry.qty;
+        }
+
+        const extraItemsCount = Math.max(0, physicalItems.length - 1 + additionalQty);
+        let rate = highestBase + extraItemsCount * 2.00;
+
+        if (method === "express") {
+          rate += expressAdd;
+        } else if (physicalSubtotal >= maxFreeThreshold) {
+          return {
+            amount: 0,
+            label: "FREE ($" + maxFreeThreshold + "+ Gear)",
+            eta: country === "CA" || country === "US" ? "6–11 business days (Tracked)" : "8–14 business days (Tracked)",
+            isFree: true,
+            source: "rule"
+          };
+        }
+
+        const etaText = method === "express"
+          ? "3–6 business days (Priority Tracked)"
+          : (country === "CA" || country === "US" ? "6–11 business days (Tracked)" : "8–14 business days (Tracked)");
+
+        return {
+          amount: Number(rate.toFixed(2)),
+          label: "$" + rate.toFixed(2),
+          eta: etaText + " • ~" + (totalGrams / 1000).toFixed(2) + " kg",
+          isFree: false,
+          source: "rule"
+        };
+      }
+
+      async function fetchLiveShippingRates(country, method, postal) {
+        const physicalItems = cart.filter((e) => CATALOG[e.sku] && CATALOG[e.sku].type === "physical");
+        if (physicalItems.length === 0) {
+          liveRateOverride = null;
+          renderAll();
+          return;
+        }
+
+        try {
+          const res = await fetch(SHIPPING_RATES_API_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              country,
+              method,
+              postal: postal || "",
+              items: physicalItems.map((i) => ({ sku: i.sku, qty: i.qty }))
+            })
+          });
+          if (!res.ok) return;
+          const data = await res.json();
+          if (data && typeof data.amount === "number" && Number.isFinite(data.amount) && data.amount >= 0) {
+            liveRateOverride = {
+              amount: Number(data.amount.toFixed(2)),
+              label: data.amount === 0 ? "FREE" : "$" + Number(data.amount).toFixed(2),
+              eta: typeof data.eta === "string" ? data.eta : "Live carrier rate",
+              isFree: data.amount === 0,
+              source: "live-api"
+            };
+            renderAll();
+          }
+        } catch (_) {
+          // Keep rule-based estimate when standalone without backend
+        }
+      }
+
+      function scheduleLiveShippingQuote() {
+        if (shippingFetchTimer) clearTimeout(shippingFetchTimer);
+        shippingFetchTimer = setTimeout(() => {
+          const postalEl = document.getElementById("ship-postal");
+          fetchLiveShippingRates(getSelectedCountry(), getSelectedShipMethod(), postalEl ? postalEl.value.trim() : "");
+        }, 250);
+      }
+
+      function computeTotals() {
+        let subtotal = 0;
+        let physicalSubtotal = 0;
+        let totalCount = 0;
+        let hasPhysical = false;
+        let hasRattan = false;
+        const physicalItems = [];
+
+        for (const entry of cart) {
+          const product = CATALOG[entry.sku];
+          if (!product) continue;
+          const lineAmt = product.price * entry.qty;
+          subtotal += lineAmt;
+          totalCount += entry.qty;
+          if (product.type === "physical") {
+            hasPhysical = true;
+            physicalSubtotal += lineAmt;
+            physicalItems.push(entry);
+          }
+          if (entry.sku === "WC-RATTAN-03" || entry.sku === "WC-BUNDLE-06") hasRattan = true;
+        }
+
+        const country = getSelectedCountry();
+        const method = getSelectedShipMethod();
+        const quote = liveRateOverride || computeLocalShippingQuote(country, method, physicalSubtotal, physicalItems);
+        const shipping = hasPhysical ? quote.amount : 0;
+
+        return {
+          subtotal,
+          shipping,
+          shippingLabel: hasPhysical ? quote.label : "Free (Digital)",
+          shippingEta: quote.eta,
+          shippingSource: quote.source,
+          total: subtotal + shipping,
+          totalCount,
+          hasPhysical,
+          hasRattan,
+          country,
+          method
+        };
+      }
+
+            // Safe DOM element builder (prevents XSS via innerHTML)
+      function createLineItemRow(entry, product, compact) {
+        const row = document.createElement("div");
+        row.className = "flex items-center justify-between gap-3 bg-[#120d0a] border border-amber-900/50 rounded-md px-3 py-2.5";
+
+        const left = document.createElement("div");
+        left.className = "min-w-0 flex-1";
+
+        const title = document.createElement("p");
+        title.className = "text-stone-200 font-medium truncate";
+        title.textContent = product.name;
+
+        const meta = document.createElement("p");
+        meta.className = "text-xs text-stone-400";
+        meta.textContent = product.type === "digital"
+          ? "Instant Digital Access • $" + product.price.toFixed(2)
+          : "$" + product.price.toFixed(2) + " each";
+
+        left.appendChild(title);
+        left.appendChild(meta);
+
+        const right = document.createElement("div");
+        right.className = "flex items-center gap-2 shrink-0";
+
+        if (product.type === "physical") {
+          const minusBtn = document.createElement("button");
+          minusBtn.type = "button";
+          minusBtn.className = "w-6 h-6 rounded border border-amber-800/70 text-stone-300 hover:border-amber-400 text-xs font-bold";
+          minusBtn.textContent = "−";
+          minusBtn.setAttribute("aria-label", "Decrease quantity");
+          minusBtn.addEventListener("click", () => updateQty(entry.sku, -1));
+
+          const qtySpan = document.createElement("span");
+          qtySpan.className = "text-xs text-amber-100 w-5 text-center font-semibold";
+          qtySpan.textContent = String(entry.qty);
+
+          const plusBtn = document.createElement("button");
+          plusBtn.type = "button";
+          plusBtn.className = "w-6 h-6 rounded border border-amber-800/70 text-stone-300 hover:border-amber-400 text-xs font-bold";
+          plusBtn.textContent = "+";
+          plusBtn.setAttribute("aria-label", "Increase quantity");
+          plusBtn.addEventListener("click", () => updateQty(entry.sku, 1));
+
+          right.appendChild(minusBtn);
+          right.appendChild(qtySpan);
+          right.appendChild(plusBtn);
+        } else {
+          const removeBtn = document.createElement("button");
+          removeBtn.type = "button";
+          removeBtn.className = "text-xs text-stone-400 hover:text-red-400 px-1";
+          removeBtn.textContent = "Remove";
+          removeBtn.addEventListener("click", () => updateQty(entry.sku, -1));
+          right.appendChild(removeBtn);
+        }
+
+        if (!compact) {
+          const lineTotal = document.createElement("span");
+          lineTotal.className = "text-amber-300 font-semibold text-xs w-14 text-right";
+          lineTotal.textContent = "$" + (product.price * entry.qty).toFixed(2);
+          right.appendChild(lineTotal);
+        }
+
+        row.appendChild(left);
+        row.appendChild(right);
+        return row;
+      }
+
+      function renderAll() {
+        const totals = computeTotals();
+
+        // Update header badge
+        document.getElementById("cart-count").textContent = String(totals.totalCount);
+
+        // Render Modal Cart
+        const modalItemsEl = document.getElementById("cart-items");
+        modalItemsEl.replaceChildren();
+        if (cart.length === 0) {
+          const emptyMsg = document.createElement("p");
+          emptyMsg.className = "text-stone-400";
+          emptyMsg.textContent = "Your bag is currently empty.";
+          modalItemsEl.appendChild(emptyMsg);
+        } else {
+          for (const entry of cart) {
+            modalItemsEl.appendChild(createLineItemRow(entry, CATALOG[entry.sku], true));
+          }
+        }
+        document.getElementById("cart-total").textContent = "$" + totals.subtotal.toFixed(2);
+
+        // Render Checkout Sidebar
+        const summaryItemsEl = document.getElementById("checkout-summary-items");
+        summaryItemsEl.replaceChildren();
+        if (cart.length === 0) {
+          const emptyMsg = document.createElement("p");
+          emptyMsg.className = "text-stone-400 text-xs";
+          emptyMsg.textContent = "No items selected yet. Add the Solo Course or any training gear above.";
+          summaryItemsEl.appendChild(emptyMsg);
+        } else {
+          for (const entry of cart) {
+            summaryItemsEl.appendChild(createLineItemRow(entry, CATALOG[entry.sku], false));
+          }
+        }
+
+        // Toggle shipping fields & upsell visibility
+        const shippingSection = document.getElementById("shipping-fields");
+        const shipInputs = shippingSection.querySelectorAll("input, select");
+        if (totals.hasPhysical) {
+          shippingSection.classList.remove("hidden");
+          shipInputs.forEach((el) => { el.required = true; });
+        } else {
+          shippingSection.classList.add("hidden");
+          shipInputs.forEach((el) => { el.required = false; });
+        }
+
+        const upsellBox = document.getElementById("checkout-upsell-box");
+        upsellBox.classList.toggle("hidden", totals.hasRattan);
+
+        // Update totals & live shipping quote banner
+        document.getElementById("summary-subtotal").textContent = "$" + totals.subtotal.toFixed(2);
+        document.getElementById("summary-shipping").textContent = totals.shippingLabel;
+        const quoteNoteEl = document.getElementById("shipping-quote-note");
+        if (quoteNoteEl) {
+          const modeTag = totals.shippingSource === "live-api" ? "Live API" : "Estimated Zone Rate";
+          quoteNoteEl.textContent = totals.hasPhysical
+            ? modeTag + " (" + totals.country + "): " + totals.shippingEta + "."
+            : "Digital-only order: immediate email delivery with $0 shipping.";
+        }
+        document.getElementById("summary-total").textContent = "$" + totals.total.toFixed(2);
+        document.getElementById("checkout-btn-total").textContent = "$" + totals.total.toFixed(2);
+        document.getElementById("submit-checkout-btn").disabled = cart.length === 0;
+      }
+
+      // Bind Product Add Buttons
+      document.querySelectorAll(".add-to-bag-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const sku = btn.getAttribute("data-sku");
+          addToCart(sku);
+          const original = btn.textContent;
+          btn.textContent = "Added ✓";
+          setTimeout(() => {
+            btn.textContent = original;
+          }, 900);
+        });
+      });
+
+      // Bind Course Enroll Buttons -> Add course & jump to checkout
+      document.querySelectorAll("[data-add-course]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          addToCart("WC-COURSE-00");
+          document.getElementById("checkout").scrollIntoView({ behavior: "smooth" });
+        });
+      });
+
+      // Modal Controls
+      const cartModal = document.getElementById("cart-modal");
+      function closeModal() {
+        cartModal.classList.add("hidden");
+        cartModal.classList.remove("flex");
+      }
+
+      document.getElementById("open-cart-btn").addEventListener("click", () => {
+        cartModal.classList.remove("hidden");
+        cartModal.classList.add("flex");
+      });
+      document.getElementById("close-cart-btn").addEventListener("click", closeModal);
+      document.getElementById("modal-checkout-link").addEventListener("click", closeModal);
+      cartModal.addEventListener("click", (e) => {
+        if (e.target === cartModal) closeModal();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !cartModal.classList.contains("hidden")) {
+          closeModal();
+        }
+      });
+
+      document.getElementById("clear-cart-btn").addEventListener("click", () => {
+        cart = [];
+        saveCart();
+        renderAll();
+      });
+
+      ["ship-country", "ship-method"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener("change", () => {
+            liveRateOverride = null;
+            renderAll();
+            scheduleLiveShippingQuote();
+          });
+        }
+      });
+      const postalInput = document.getElementById("ship-postal");
+      if (postalInput) {
+        postalInput.addEventListener("input", () => {
+          liveRateOverride = null;
+          scheduleLiveShippingQuote();
+        });
+      }
+
+            document.getElementById("reset-default-order-btn").addEventListener("click", () => {
+        cart = [{ sku: "WC-COURSE-00", qty: 1 }];
+        saveCart();
+        renderAll();
+      });
+
+      // Email validation helper
+      function isValidEmail(email) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) && email.length <= 120;
+      }
+
+      // Lead Magnet Form with Rate-Limit & Honeypot
+      let lastLeadSubmit = 0;
+      document.getElementById("lead-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const hp = document.getElementById("lead-hp").value;
+        if (hp) return; // Bot trap triggered
+
+        const now = Date.now();
+        if (now - lastLeadSubmit < 5000) return;
+
+        const emailInput = document.getElementById("lead-email");
+        const statusEl = document.getElementById("lead-status");
+        const email = emailInput.value.trim();
+
+        if (!isValidEmail(email)) {
+          statusEl.textContent = "Please enter a valid email address.";
+          statusEl.className = "text-xs text-red-400 mt-2";
+          statusEl.classList.remove("hidden");
+          return;
+        }
+
+        lastLeadSubmit = now;
+        statusEl.textContent = "Checklist queued for " + email + ". Connect your ESP webhook to send automatically.";
+        statusEl.className = "text-xs text-emerald-400 mt-2";
+        statusEl.classList.remove("hidden");
+        e.target.reset();
+      });
+
+      // Checkout Submission Handler
+      document.getElementById("checkout-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const errorBox = document.getElementById("checkout-error");
+        const successBox = document.getElementById("checkout-success");
+        errorBox.classList.add("hidden");
+        successBox.classList.add("hidden");
+
+        if (document.getElementById("checkout-hp").value) return; // Bot trap
+
+        if (cart.length === 0) {
+          errorBox.textContent = "Your order is empty. Please add the course or training gear first.";
+          errorBox.classList.remove("hidden");
+          return;
+        }
+
+        const name = document.getElementById("cust-name").value.trim();
+        const email = document.getElementById("cust-email").value.trim();
+        const agreed = document.getElementById("terms-agree").checked;
+        const totals = computeTotals();
+
+        if (!name || name.length < 2) {
+          errorBox.textContent = "Please enter your full name.";
+          errorBox.classList.remove("hidden");
+          return;
+        }
+
+        if (!isValidEmail(email)) {
+          errorBox.textContent = "Please enter a valid email address for order confirmation.";
+          errorBox.classList.remove("hidden");
+          return;
+        }
+
+        let shipping = null;
+        if (totals.hasPhysical) {
+          const address = document.getElementById("ship-address").value.trim();
+          const city = document.getElementById("ship-city").value.trim();
+          const region = document.getElementById("ship-region").value.trim();
+          const postal = document.getElementById("ship-postal").value.trim();
+          const country = document.getElementById("ship-country").value;
+
+          if (!address || !city || !region || !postal) {
+            errorBox.textContent = "Please complete all required shipping address fields for your training gear.";
+            errorBox.classList.remove("hidden");
+            return;
+          }
+          shipping = { address, city, region, postal, country };
+        }
+
+        if (!agreed) {
+          errorBox.textContent = "Please agree to the Terms of Service & Refund Policy before continuing.";
+          errorBox.classList.remove("hidden");
+          return;
+        }
+
+        const payload = {
+          items: cart.map((c) => ({ sku: c.sku, qty: c.qty })),
+          customer: { name, email },
+          shipping,
+          shippingQuote: {
+            country: totals.country,
+            method: totals.method,
+            amount: totals.shipping,
+            source: totals.shippingSource
+          }
+        };
+
+        const submitBtn = document.getElementById("submit-checkout-btn");
+        submitBtn.disabled = true;
+        const originalText = submitBtn.textContent;
+        submitBtn.textContent = "Creating Secure Session...";
+
+        // Direct Stripe Payment Link redirect for digital-only course orders
+        const isCourseOnly = cart.length === 1 && cart[0].sku === "WC-COURSE-00";
+        if (isCourseOnly && CATALOG["WC-COURSE-00"].stripePaymentLink) {
+          const courseUrl = new URL(CATALOG["WC-COURSE-00"].stripePaymentLink);
+          courseUrl.searchParams.set("prefilled_email", email);
+          window.location.assign(courseUrl.toString());
+          return;
+        }
+
+        try {
+          const res = await fetch(CHECKOUT_API_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+
+          if (res.ok) {
+            const data = await res.json();
+            if (data && typeof data.checkoutUrl === "string" && data.checkoutUrl.startsWith("https://")) {
+              window.location.assign(data.checkoutUrl);
+              return;
+            }
+          }
+          throw new Error("Backend endpoint not connected yet.");
+        } catch (_) {
+          // Graceful fallback preview when running as a standalone static HTML file
+          successBox.replaceChildren();
+          const line1 = document.createElement("p");
+          line1.className = "font-bold text-emerald-100";
+          line1.textContent = "Order Payload Validated ($" + totals.total.toFixed(2) + " USD)";
+
+          const line2 = document.createElement("p");
+          line2.textContent = "Ready to redirect " + email + " to Stripe Checkout. Ensure your Netlify function /api/create-checkout-session is deployed with STRIPE_SECRET_KEY.";
+
+          successBox.appendChild(line1);
+          successBox.appendChild(line2);
+          successBox.classList.remove("hidden");
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+        }
+      });
+
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
